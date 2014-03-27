@@ -30,7 +30,7 @@ Folgende Daten können zu einer Messung gespeichert werden:
 
 
 ## API Endpunkt
-Die aktuelle Adresse des API Endpunkts ist: [http://opensensemap.org:8000/](http://opensensemap.org:8000/)
+Die aktuelle Adresse des API Endpunkts ist: [http://opensensemap.org:8000/](http://opensensemap.org:8000/boxes)
 
 ## Lesen von Daten
 Die folgenden Ressourcen befinden sich relativ zum API Endpunkt.
