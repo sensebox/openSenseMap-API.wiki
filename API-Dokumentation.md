@@ -36,15 +36,15 @@ Die aktuelle Adresse des API Endpunkts ist: [http://opensensemap.org:8000/](http
 Die folgenden Ressourcen befinden sich relativ zum API Endpunkt.
 
 Boxes
-* /boxes
-* /boxes/boxId
+* `/boxes`
+* `/boxes/:boxId`
 
 Sensors
-* /sensors
-* /sensors/sensorId
+* `/boxes/:boxId/sensors`
 
 Measurements
-* /boxes/boxId/sensors
-
+* `/boxes/:boxId/data/:sensorId` für alle Messungen
+* `/boxes/:boxId/data/:sensorId?from-date=:date1&to-date=:date2` für Messungen im Zeitraum von *date1* bis *date2*
 
 ## Schreiben von Daten
+* POST Messwert in JSON z.B.: `{"value":"12.5"}` zu `/boxes/:boxId/:sensorId`
