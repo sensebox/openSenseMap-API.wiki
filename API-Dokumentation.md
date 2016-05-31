@@ -36,15 +36,39 @@ Die aktuelle Adresse des API Endpunkts ist: [http://opensensemap.org:8000/](http
 Die folgenden Ressourcen befinden sich relativ zum API Endpunkt.
 
 Boxes
-* `/boxes`
-* `/boxes/:boxId`
+* alle senseBoxen
+    * Method: `GET`
+    * URL: `/boxes`
+* senseBox mit ID
+    * Method: `GET`
+    * URL: `/boxes/:boxId`
+    * param: `boxId=[String]`
 
 Sensors
-* `/boxes/:boxId/sensors`
+* angeschlossene Sensoren einer senseBox
+    * Method: `GET`
+    * URL: `/boxes/:boxId/sensors`
+    * param: `boxId=[String]`
 
 Measurements
-* `/boxes/:boxId/data/:sensorId` für alle Messungen
-* `/boxes/:boxId/data/:sensorId?from-date=:date1&to-date=:date2` für Messungen im Zeitraum von *date1* bis *date2*
+* alle Messungen eines Sensors einer senseBox
+    * Method: `GET`
+    * URL: `/boxes/:boxId/data/:sensorId` 
+    * params: 
+        * `boxId=[String]`
+        * `sensorId=[String]`
+
+* alle Messungen eines Sensors einer senseBox in einem Zeitraum
+    * Method: `GET`
+    * URL: `/boxes/:boxId/data/:sensorId?from-date=:date1&to-date=:date2`
+    * params: 
+        * `boxId=[String]`
+        * `sensorId=[String]`
+        * `date1=[Date]`
+        * `date2=[Date]`
 
 ## Schreiben von Daten
-* POST Messwert in JSON z.B.: `{"value":"12.5"}` zu `/boxes/:boxId/:sensorId`
+* Messung eines Sensors einer senseBox hinzufügen
+    * Method: `POST`
+    * URL: `/boxes/:boxId/:sensorId`
+    * Data: `{"value":"sensorValue"}` e.g. `{"value":"12.5"}`
