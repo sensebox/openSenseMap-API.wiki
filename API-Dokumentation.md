@@ -1,4 +1,6 @@
-Dieses Dokument beschreibt die bereitgestellte API und das zugrunde liegende Datenmodell.
+Dieses Dokument beschreibt informell die bereitgestellte API und das zugrunde liegende Datenmodell.
+
+Eine automatisch generierte und formellere Dokumentation findet sich [hier](http://sensebox.github.io/openSenseMap-API/).
 
 ## Datenmodell
 Das aktuelle Datenmodell besteht aus 3 Tabellen:
